@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name": "ServiceNow TV Auto-Refresh",
+    "version": "1.0",
+    "description": "Automatically refreshes ServiceNow dashboards every 5 minutes.",
+    "permissions": [
+        "alarms",
+        "tabs"
+    ],
+    "host_permissions": [
+        "https://*.service-now.com/*"
+    ],
+    "icons": {
+        "128": "icon.png"
+    },
+    "background": {
+        "service_worker": "background.js"
+    }
+}
